@@ -1,0 +1,5 @@
+{
+  "name": "Gestión de Proveedores",
+  "description": "Plataforma para el registro de proveedores, carga de documentos y gestión administrativa de aprobaciones.",
+  "requestFramePermissions": []
+}
